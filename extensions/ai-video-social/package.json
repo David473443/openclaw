@@ -1,0 +1,22 @@
+{
+  "name": "@openclaw/ai-video-social",
+  "version": "2026.2.4",
+  "description": "Free AI video generation and social media auto-posting",
+  "type": "module",
+  "dependencies": {
+    "@huggingface/inference": "^3.5.0",
+    "googleapis": "^149.0.0",
+    "jose": "^5.9.6",
+    "lumaai": "^1.8.2",
+    "twitter-api-v2": "^1.19.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "openclaw": "workspace:*"
+  },
+  "openclaw": {
+    "extensions": [
+      "./index.ts"
+    ]
+  }
+}
