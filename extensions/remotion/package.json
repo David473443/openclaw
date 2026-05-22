@@ -1,0 +1,29 @@
+{
+  "name": "@openclaw/remotion",
+  "version": "2026.5.22",
+  "description": "OpenClaw Remotion video rendering plugin",
+  "type": "module",
+  "dependencies": {
+    "@sinclair/typebox": "0.34.48"
+  },
+  "devDependencies": {
+    "openclaw": "workspace:*"
+  },
+  "peerDependencies": {
+    "@remotion/renderer": ">=4.0.0",
+    "@remotion/lambda": ">=4.0.0"
+  },
+  "peerDependenciesMeta": {
+    "@remotion/renderer": {
+      "optional": true
+    },
+    "@remotion/lambda": {
+      "optional": true
+    }
+  },
+  "openclaw": {
+    "extensions": [
+      "./index.ts"
+    ]
+  }
+}
