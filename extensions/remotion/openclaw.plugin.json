@@ -1,0 +1,50 @@
+{
+  "id": "remotion",
+  "name": "Remotion",
+  "description": "Render Remotion video compositions locally or via AWS Lambda.",
+  "uiHints": {
+    "serveUrl": {
+      "label": "Serve URL",
+      "help": "URL of the bundled Remotion project (from npx remotion bundle or Remotion Lambda)."
+    },
+    "outputDir": {
+      "label": "Output Directory",
+      "help": "Default directory for locally rendered video files."
+    },
+    "codec": {
+      "label": "Default Codec"
+    },
+    "timeoutMs": {
+      "label": "Timeout (ms)",
+      "advanced": true
+    },
+    "awsRegion": {
+      "label": "AWS Region",
+      "help": "AWS region for Lambda rendering (e.g. us-east-1)."
+    },
+    "functionName": {
+      "label": "Lambda Function Name",
+      "help": "Remotion Lambda function name deployed in your AWS account."
+    },
+    "framesPerLambda": {
+      "label": "Frames per Lambda",
+      "advanced": true
+    }
+  },
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "serveUrl": { "type": "string" },
+      "outputDir": { "type": "string" },
+      "codec": {
+        "type": "string",
+        "enum": ["h264", "vp8", "vp9", "hevc", "mp3", "wav", "aac", "gif", "h265"]
+      },
+      "timeoutMs": { "type": "number" },
+      "awsRegion": { "type": "string" },
+      "functionName": { "type": "string" },
+      "framesPerLambda": { "type": "number" }
+    }
+  }
+}
